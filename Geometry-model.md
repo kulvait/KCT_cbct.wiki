@@ -19,10 +19,7 @@ We use available tools to download and use a publicly available CT volume to dem
 First I selected the dataset from [Cancer imaging archive](https://public.cancerimagingarchive.net/) containing a brain CT scan, ID TCGA-19-1787.
 Using the procedure described on their pages, I have downloaded the set of DICOM files related to this dataset. Because for the purpose of this example, I intend to transform this dataset into the raw format, that can be used by the tool, I would like to mention, that these data are published under the terms of Creative Commons Attribution 3.0 Unported License (http://creativecommons.org/licenses/by/3.0/) and the [following terms](License-to-use-TCGA-GBM-collection-or-derived-patient-data-(Example-CT-scan)). This licencing apply to any user even the user of the derived data, which I publish here in scope of this demonstration. This demonstration shall show the work with the dataset I am not affiliated with anyhow.
 
-From the DICOM header we can see that it is a scan on SIEMENS Sensation Cardiac 64 CT machine. It contains 124 slices with the thickness of 1.5mm of the dimension 512x512, the voxel sizes are (0.64453125mm, 0.64453125mm, 1.5mm). To work with such data in the KCT, we first need to convert it to the raw format called DEN that is used by KCT. I will convert these data first to the numpy.ndarray and then in turn to the DEN format, because this kind of conversion is possible by means of KCT_denpy package.
-
- I have a tool how to convert given numpy.ndarray to the DEN format. First step is to rename the input forlder with dicoms to something without spaces in the directory name, so the *.dcm files will be in the directory named "DICOM".
-
+From the DICOM header we can see that it is a scan on SIEMENS Sensation Cardiac 64 CT machine. It contains 124 slices with the thickness of 1.5mm of the dimension 512x512, the voxel sizes are (0.64453125mm, 0.64453125mm, 1.5mm). To work with such data in the KCT, we first need to convert it to the raw format called DEN that is used by KCT. I will convert these data first to the numpy.ndarray and then in turn to the DEN format, because this kind of conversion is possible by means of [KCT_denpy package](https://github.com/kulvait/KCT_denpy).
 
 
 
