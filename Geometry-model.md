@@ -11,4 +11,4 @@ In the situation, where user needs a setup, where the zero of word coordinates i
 
 By this mechanism it is possible to reconstruct the volume outside the zero of the world coordinates, that is usually connected with the center of rotation.
 
-The geometry model of the most of the projectors expects that the rotation axis is perpendicular with the $x_3$ axis of the world coordinates, that the detector cells are rectangle shaped with the dimensions $\chi_1$ and $\chi_2$ and $\chi_2$ is perpendicular to the $x_2$.
+The geometry model of the most of the projectors expects that the rotation axis is parallel with the $x_3$ axis of the world coordinates, that the detector cells are rectangle shaped with the dimensions $\chi_1$ and $\chi_2$ and $\chi_2$ is parallel wit the $x_2$.
