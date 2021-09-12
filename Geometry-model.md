@@ -1,0 +1,8 @@
+We expect the setup, where the center of the volume of interest is a reference point, normally identified with the zero of the world coordinates. In the situation, where user needs a setup, where the zero of word coordinates is not at the center of volume, the following parameters needs to be specified
+`    --volume-centerx FLOAT:FLOAT in [-10000 - 10000] Needs: --volume-centery --volume-centerz`
+                                `X coordinate of the volume center in mm, defaults to 0.00.`
+    `--volume-centery FLOAT:FLOAT in [-10000 - 10000] Needs: --volume-centerx --volume-centerz`
+                                `Y coordinate of the volume center in mm, defaults to 0.00.`
+    `--volume-centerz FLOAT:FLOAT in [-10000 - 10000] Needs: --volume-centerx --volume-centery`
+                                `Z coordinate of the volume center in mm, defaults to 0.00.`
+These coordinates are with respect to the center of volume.
