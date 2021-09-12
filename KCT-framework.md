@@ -1,21 +1,21 @@
-KCT framework is a set of sotware tools to process computer tomography data. It was founded by Vojtěch Kulvait to support his PostDoc research at University of Magdeburg 2018-2021. Work is focused on processing, manipulating and reconstructing the data from the C-Arm CT systems with a flat panel detector, FDCT. It consist of multiple packages described below.
+KCT framework is a set of sotware tools to process computer tomography data. It was founded by Vojtěch Kulvait to support his PostDoc research at University of Magdeburg 2018-2021. Work is focused on processing, manipulating and reconstructing the data from the C-Arm CT systems with a flat panel detector, FDCT. It consists of multiple packages described below.
 
-## KCT dentk
+## [KCT dentk](https://github.com/kulvait/KCT_dentk)
 
 It contains tools written in C++ to process files in an extended raw format to store 3D volume data. Format is derived and compatible with the format reffered as Dennerlein or DEN format. 
 
-## KCT cbct
+## [KCT cbct](https://github.com/kulvait/KCT_cbct)
 
-Contains C++ and OpenCL implementation of various methods for algebraic reconstruction.
+Contains C++ and OpenCL implementation of various methods for algebraic CT reconstruction.
 
-## KCT denpy
-
-Python package to manipulate filues in DEN format. It uses pydicom package to read DICOM data. Files in formats is possible to convert to numpy.ndarray. By this mechanism is possible to convert series of DICOM files into the DEN files that are used within the framework.
-
-## KCT ctiol
+## [KCT ctiol](https://github.com/kulvait/KCT_ctiol)
 
 C++ library with input output routines for asynchronous thread safe reading/writing CT data. This library is typically a dependency/submodule of other C++ tools in KCT.
 
-## KCT ctiol
+## [KCT ctmal](https://github.com/kulvait/KCT_ctmal)
 
 C++ library with mathematic/algebraic algorithms for supporting CT data manipulation. This library is typically a dependency/submodule of other C++ tools in KCT.
+
+## [KCT denpy](https://github.com/kulvait/KCT_denpy)
+
+Python package to manipulate filues in DEN format. It uses pydicom package to read DICOM data. Files in formats is possible to convert to numpy.ndarray. By this mechanism is possible to convert series of DICOM files into the DEN files that are used within the framework.
