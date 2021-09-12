@@ -20,7 +20,7 @@ First I selected the dataset from [Cancer imaging archive](https://public.cancer
 
 Using the procedure described on their pages, I have downloaded the set of DICOM files related to this dataset.
 
-Because for the purpose of this example, I intend to transform this dataset into the raw format, that can be used by the tool, I would like to mention, that these data are published under the terms of Creative Commons Attribution 3.0 Unported License (http://creativecommons.org/licenses/by/3.0/) and the [following terms](License). This licencing apply to any user even the user of the derived data, which I publish here in scope of this demonstration.
+Because for the purpose of this example, I intend to transform this dataset into the raw format, that can be used by the tool, I would like to mention, that these data are published under the terms of Creative Commons Attribution 3.0 Unported License (http://creativecommons.org/licenses/by/3.0/) and the [following terms](License-to-use-TCGA-GBM-collection-or-derived-patient-data-(Example-CT-scan)). This licencing apply to any user even the user of the derived data, which I publish here in scope of this demonstration.
 
 
 
