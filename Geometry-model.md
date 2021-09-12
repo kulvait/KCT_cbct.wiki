@@ -12,3 +12,16 @@ In the situation, where user needs a setup, where the zero of word coordinates i
 By this mechanism it is possible to reconstruct the volume outside the zero of the world coordinates, that is usually connected with the center of rotation.
 
 The geometry model of the most of the projectors expects that the rotation axis is parallel with the $x_3$ axis of the world coordinates, that the detector cells are rectangle shaped with the dimensions $\chi_1$ and $\chi_2$ and $\chi_2$ is parallel wit the $x_2$.
+
+# Example geometry setup
+We use available tools to download and use a publicly available CT volume to demonstrate typical geometry setup and basic work with the tool.
+
+First I selected the dataset from [Cancer imaging archive](https://public.cancerimagingarchive.net/) containing a brain CT scan, ID TCGA-19-1787.
+
+Using the procedure described on their pages, I have downloaded the set of DICOM files related to this dataset.
+
+Because for the purpose of this example, I intend to transform this dataset into the raw format, that can be used by the tool, I would like to mention, that these data are published under the terms of Creative Commons Attribution 3.0 Unported License (http://creativecommons.org/licenses/by/3.0/) and the following terms. This licencing apply to any user even the user of the derived data, which I publish here in scope of this demonstration.
+
+
+
+
