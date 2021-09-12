@@ -2,8 +2,20 @@ KCT framework is a set of sotware tools to process computer tomography data. It 
 
 ## KCT dentk
 
-It contains tools written in C++ to process files in an extended raw format, derived and compatible with the format sometimes reffered as Dennerlein format. 
+It contains tools written in C++ to process files in an extended raw format to store 3D volume data. Format is derived and compatible with the format reffered as Dennerlein or DEN format. 
 
 ## KCT cbct
 
 Contains C++ and OpenCL implementation of various methods for algebraic reconstruction.
+
+## KCT denpy
+
+Python package to manipulate filues in DEN format. It uses pydicom package to read DICOM data. Files in formats is possible to convert to numpy.ndarray. By this mechanism is possible to convert series of DICOM files into the DEN files that are used within the framework.
+
+## KCT ctiol
+
+C++ library with input output routines for asynchronous thread safe reading/writing CT data. This library is typically a dependency/submodule of other C++ tools in KCT.
+
+## KCT ctiol
+
+C++ library with mathematic/algebraic algorithms for supporting CT data manipulation. This library is typically a dependency/submodule of other C++ tools in KCT.
