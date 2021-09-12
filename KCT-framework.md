@@ -8,7 +8,7 @@ Contains C++ and OpenCL implementation of various methods for algebraic CT recon
 
 ## [KCT dentk](https://github.com/kulvait/KCT_dentk)
 
-It contains tools written in C++ to process files in an extended raw format to store 3D volume data. Format is derived and compatible with the format reffered as Dennerlein or DEN format.
+It contains tools written in C++ to process files in the [DEN format](DEN-format) to store 3D volume data. Format is derived and compatible with the format reffered as Dennerlein or DEN format.
 
 ## [KCT denpy](https://github.com/kulvait/KCT_denpy)
 
